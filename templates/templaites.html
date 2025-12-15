@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>pequena pagina</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; /*garante que o padding e a borda sejam incluídos na largura e altura totais dos elementos*/
+            font-family: Arial, sans-serif; /*define a fonte padrão para todo o documento*/
+        }
+
+        body{
+            height: 100vh; /*define a altura da página como 100% da altura da janela de visualização*/
+            background-color: lightblue; /*define a cor de fundo da página*/
+            display: flex; /*usa flexbox para alinhar os elementos*/
+            justify-content: center; /*centraliza os elementos horizontalmente*/
+            align-items: center; /*centraliza os elementos verticalmente*/
+
+        }
+
+       .container {
+            width: 50%;
+            margin: 50% auto; /*adiciona um espaço acima do contêiner*/
+            padding: 10px; /*adiciona um espaço interno ao contêiner*/
+            border: 1px solid #ccc;/*cria uma borda cinza clara ao redor do contêiner*/
+            border-radius: 5px; /*arredonda os cantos da borda*/
+            background-color: cornflowerblue; /*define a cor de fundo do contêiner*/
+            display: flexbox; /*usa flexbox para alinhar os elementos*/
+            flex-direction: column; /*alinha os elementos em uma coluna*/
+            justify-content: center; /*centraliza os elementos verticalmente*/
+            align-items: center; /*centraliza os elementos horizontalmente*/
+            
+       }
+       .botao{
+        text-align: center; /*centraliza o botão horizontalmente*/
+        margin-top: 20px; /*adiciona um espaço acima do botão*/
+        border-radius: 10px; /*arredonda os cantos do botão*/
+       }
+
+
+
+      </style>
+</head>
+<body>
+    
+    <div class="container">
+        <h2>Entrar no Sistema</h2>
+       
+            
+            <label for="usuario">Usuário/Email:</label>
+            <input type="text" id="usuario" name="nome" required placeholder="Digite seu usuário ou email">
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="criarSenha" required placeholder="Digite sua senha">
+            <form action="/pagina_um">
+            <div class="botao">
+            <button type="submit" style="">Entrar</button>
+        </div>
+        </form>
+    </div>
+
+
+</body>
+</html>

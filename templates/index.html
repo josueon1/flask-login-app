@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body{
+            margin: 0;/*remove a margem padrão de todos os elementos*/
+            padding: 0;/*remove o padding padrão de todos os elementos*/
+            background-color: lightblue; /*define a cor de fundo da página*/
+            font-family: Arial, sans-serif; /*define a fonte padrão para todo o documento*/
+     }
+
+     .inicil{
+       display: flex; /*usa flexbox para alinhar os elementos*/
+       justify-content: end; /*centraliza os elementos horizontalmente*/
+        padding: 20px; /*adiciona um espaço interno ao cabeçalho*/
+     }
+     .main img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+   .main {
+    justify-content: center; /*centraliza os elementos horizontalmente*/
+    align-items: center; /*centraliza os elementos verticalmente*/
+    display: flex; /*usa flexbox para alinhar os elementos*/
+    height: 80vh; /* define a altura da seção principal */
+    width: 30%;
+    margin: 0 auto; /* centraliza a seção principal horizontalmente */
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+form {
+  position: fixed;   /* fixa na tela */
+    top: 0;            /* começa no topo */
+    left: 0;           /* fixa na borda esquerda */
+    width: 200px;      /* largura da barra */
+    height: 100%;      /* ocupa toda altura da tela */
+    background-color: #f2f2f2;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.lateral{
+    position: absolute; /*fixa a barra lateral na lateral da tela*/
+    top: 50%; /*centraliza verticalmente a barra lateral*/
+    right: 0; /*alinha a barra lateral à direita da tela*/
+    transform: translateY(-50%); /*centraliza verticalmente a barra lateral*/
+    background-color: white; /*define a cor de fundo da barra lateral*/
+    padding: 10px; /*adiciona um espaço interno à barra lateral*/
+    border-radius: 10px 0 0 10px; /*arredonda os cantos da barra lateral*/
+}
+
+
+    </style>
+</head>
+<body >
+     <div class="container">
+
+         <header>
+             <div class="inicio">
+                 <nav>
+     
+                     <ul>
+                         <li><a href="/cadastro">Login</a></li>  <!-- Link para a página de cadastro -->
+                        
+     
+                     </ul>
+                 </nav>
+             </div>
+         </header>
+         
+     
+         <main class="main">
+     
+             <div class="principal">
+                 <div class="imagem">
+                    <img src="./imagem biblia.webp" alt="imagem biblia">
+                   </div>
+     
+                    <h1>Bem vindo a minha pagina</h1>
+                    <p>
+                       <h3>  Salmo 46</h3>
+            
+            
+            
+            1Deus é o nosso refúgio e a nossa fortaleza,
+            auxílio sempre presente na adversidade.
+            
+            2Por isso não temeremos,
+            ainda que a terra trema
+            e os montes afundem no coração do mar,
+            
+            3ainda que estrondem as suas águas turbulentas
+            e os montes sejam sacudidos
+            pela sua fúria.
+            
+            4Há um rio cujos canais alegram
+            a cidade de Deus,
+            o Santo Lugar onde habita o Altíssimo.
+            
+            5Deus nela está! Não será abalada!
+            Deus vem em seu auxílio
+            desde o romper da manhã.
+            
+            6Nações se agitam, reinos se abalam;
+            ele ergue a voz, e a terra se derrete.
+            
+            7O Senhor dos Exércitos está conosco;
+            o Deus de Jacó é a nossa torre segura.
+            
+            8Venham! Vejam as obras do Senhor,
+            seus feitos estarrecedores na terra.
+            
+            9Ele dá fim às guerras até os confins da terra;
+            quebra o arco e despedaça a lança;
+            destrói os escudos com fogo.
+            
+            10"Parem de lutar! Saibam que eu sou Deus!
+            Serei exaltado entre as nações,
+            serei exaltado na terra."
+            
+            11O Senhor dos Exércitos está conosco;
+            o Deus de Jacó é a nossa torre segura.
+                    </p>
+            
+            
+            
+                </div>
+     
+         </main>
+         <form>
+     
+             <label for="nome">Nome:</label>
+             <input type="text"  name="nome" required placeholder="Digite seu nome"><br> 
+     
+             <label for="email">Email:</label>
+             <input type="email"  name="email" required placeholder="Digite seu email"><br> 
+     
+             <label for="usuario"><u>Envie-nos uma menssagem</u></label><br>
+             <textarea name="novaMensagem" name="usuario"></textarea><br>
+     
+             <button type="submit">Enviar</button>
+     
+         </form>
+     
+     
+         <div class="lateral">
+     
+             <ul>
+             
+                 <li><a href="https://www.youtube.com/watch?v=aJePD7hr9YE&list=RDhK3f7FVNtKo&index=2">feche os olhos</a></li>
+            
+                 <li><a href="/pagina_dois">menssagem de animo </a></li>
+            
+            
+                 <li><a href="/pagina_tres">menssagem de segurança</a></li>
+          
+             </ul>
+         </div>
+
+    </div>
+
+</body>
+</html>
